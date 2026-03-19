@@ -1,0 +1,7 @@
+{
+  "name": "Student Talent Explorer (天賦導師)",
+  "description": "A professional mentor platform combining Eastern and Western metaphysics with modern psychology to help students find their life purpose and career path.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
